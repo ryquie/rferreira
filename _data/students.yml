@@ -10,14 +10,14 @@ phd:
 master:
   - name: "Andrielle Couto Nora"
     title: "Construção de carteiras financeiras eficientes por meio de um sistema adaptativo e hierárquico"
-    date: 2026-12-31
+    date: 2027-12-31
     year: "Ongoing"
     studenturl: "https://www.linkedin.com/in/andrielle-couto-nora-920a26240/"
     thesisurl: ""
 
   - name: "Gustavo Borges de Rezende"
     title: "Identificação de relações causais entre neurônios estocásticos com memória de alcance variável na presença de múltiplos confundidores"
-    date: 2026-12-30
+    date: 2027-12-30
     year: "Ongoing"
     studenturl: "https://www.linkedin.com/in/gustavo-rezende-b67304250/"
     grant: "CAPES"
@@ -25,14 +25,14 @@ master:
 
   - name: "Ricardo José Córdova Soriano"
     title: "Planificación muestral más allá del TCL"
-    date: 2026-12-30
+    date: 2027-12-30
     year: "Ongoing"
     studenturl: "https://www.linkedin.com/in/ricardocordova97/"
     thesisurl: ""
 
   - name: "Salvador Enrique Rodríguez Hernández"
     title: "Modelamiento estadístico del perfil estudiantil y de su desempeño en matemática"
-    date: 2026-12-30
+    date: 2027-12-30
     year: "Ongoing"
     studenturl: "https://www.linkedin.com/in/salvador-rodríguez-hernández-031318444/"
     thesisurl: ""
@@ -110,19 +110,19 @@ undergraduate:
       year: "2026"
       studenturl: "https://www.linkedin.com/in/eduardo-rio/"
       thesisurl: ""
+      
+    - name: "Murilo Cassiavilani"
+      title: "O princípio da máxima relevância e mínima redundância para identificar relações causais em redes neuronais"
+      date: 2026-12-04
+      year: "2026"
+      studenturl: "https://www.linkedin.com/in/murilo-cassiavilani-a7b539314/"
+      thesisurl: ""
 
     - name: "Giovanna Pereira Cavalieri"
       title: "Quantificação da incerteza associada com a predição de trens de disparos neuronais"
       date: 2026-12-03
       year: "2026"
       studenturl: "https://www.linkedin.com/in/giovanna-pereira-cavalieri/"
-      thesisurl: ""
-
-    - name: "Murilo Cassiavilani"
-      title: "O princípio da máxima relevância e mínima redundância para identificar relações causais em redes neuronais"
-      date: 2026-12-04
-      year: "2026"
-      studenturl: "https://www.linkedin.com/in/murilo-cassiavilani-a7b539314/"
       thesisurl: ""
 
     - name: "Gabriel Flora Junqueira"
