@@ -106,22 +106,22 @@ undergraduate:
   thesis:
     - name: "Eduardo Rio Oliveira"
       title: "Um ensaio expositivo sobre demonstrações matemáticas na teoria da predição conformal"
-      date: 2026-12-31
-      year: "Ongoing"
+      date: 2026-12-08
+      year: "2026"
       studenturl: "https://www.linkedin.com/in/eduardo-rio/"
       thesisurl: ""
 
     - name: "Giovanna Pereira Cavalieri"
       title: "Quantificação da incerteza associada com a predição de trens de disparos neuronais"
-      date: 2026-12-30
-      year: "Ongoing"
+      date: 2026-12-03
+      year: "2026"
       studenturl: "https://www.linkedin.com/in/giovanna-pereira-cavalieri/"
       thesisurl: ""
 
     - name: "Murilo Cassiavilani"
       title: "O princípio da máxima relevância e mínima redundância para identificar relações causais em redes neuronais"
-      date: 2026-12-29
-      year: "Ongoing"
+      date: 2026-12-04
+      year: "2026"
       studenturl: "https://www.linkedin.com/in/murilo-cassiavilani-a7b539314/"
       thesisurl: ""
 
